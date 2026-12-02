@@ -109,7 +109,7 @@
     <div class="body">
       <p class="over"><i></i>In daily use</p>
       <h3>Sama</h3>
-      <p class="desc">A media app for iPhone and iPad: a library with watch status and progress, its own video player with quality, upscaling and picture controls, a reader, offline downloads, and sync between devices through its own server. Interface in English, Ukrainian and Russian.</p>
+      <p class="desc">A media app for iPhone and iPad: a library with watch status and progress, its own video player with quality, upscaling and picture controls, a reader, offline downloads, and sync between devices through its own server. Interface in English, Ukrainian and Russian. In development since 2024.</p>
       <p class="part"><span class="lbl">// My part</span>Designed the screens and the component kit, built it with AI coding tools, and I test every release on iPhone and iPad. I also run its server and the nightly backups. Private TestFlight builds, more than 20 versions so far.</p>
       <ul class="chips"><li>React Native</li><li>Swift</li><li>SQLite</li><li>Node.js</li><li>PostgreSQL</li><li>TestFlight</li></ul>
     </div>
@@ -125,24 +125,28 @@
     </ul>
 
     <div class="modules inside">
-      <div class="module"><h4>Player</h4><p>My own video player: quality switch, MetalFX upscaling, picture clean-up, frame modes, a mini-player that follows you through the app.</p></div>
-      <div class="module"><h4>Offline</h4><p>Background downloads with a home-screen widget, and offline playback through a small streaming server inside the app.</p></div>
-      <div class="module"><h4>Reader</h4><p>A reader for comics and novels that also works offline, and import of your own books: PDF, EPUB, FB2, DOCX.</p></div>
-      <div class="module"><h4>Audiobooks</h4><p>An AI narrator reads a book aloud, and a speech-recognition pass checks the recording before you hear it.</p></div>
-      <div class="module"><h4>Library</h4><p>Films, series, animation and books in one library, with status, progress and score per title, synced both ways with external tracking services.</p></div>
-      <div class="module"><h4>Cloud sync</h4><p>History, progress and time spent move between devices through my own server. Conflicts are shown and resolved, not overwritten.</p></div>
-      <div class="module"><h4>Social</h4><p>Friends, an activity feed and posts, plus push notifications for new episodes, new chapters and friends' activity.</p></div>
-      <div class="module"><h4>Recommendations</h4><p>A "For you" page with a mood picker, and a reason shown next to every suggestion.</p></div>
-      <div class="module"><h4>iPad, Mac, TV</h4><p>Its own iPad layouts, runs on Apple Silicon Macs, and a TV mode: the picture on an external display, the iPad as the remote.</p></div>
+      <div class="module"><h4>Player</h4><p>Custom player: quality switch, MetalFX upscaling, artifact clean-up, HDR boost, speed, dub choice and AirPlay. It shrinks to a mini-player while you browse.</p></div>
+      <div class="module"><h4>Offline</h4><p>Episodes and chapters download in the background, with a home-screen widget for progress. Downloaded video plays from a local server inside the app.</p></div>
+      <div class="module"><h4>Reader</h4><p>Reads comics and novels, online or downloaded. You can add your own books: PDF, EPUB, FB2, DOCX and more.</p></div>
+      <div class="module"><h4>Audiobooks</h4><p>An AI narrator turns a book into audio. Speech recognition then checks the recording for cut-offs.</p></div>
+      <div class="module"><h4>Library</h4><p>One list for films, series, animation and books, with status, progress and score. It syncs both ways with MyAnimeList and AniList.</p></div>
+      <div class="module"><h4>Cloud sync</h4><p>My server keeps history, progress and watch time the same on every device. If two devices disagree, you see both versions and pick one.</p></div>
+      <div class="module"><h4>Recommendations</h4><p>The server learns your taste from the scores in your list, one small model per user. It builds rows like For you and Because you loved, picks by mood, and says why each title was picked.</p></div>
+      <div class="module"><h4>Social</h4><p>My Feed is a timeline of new episodes for what you watch, with countdowns. Friends' ratings and progress appear as stories and on each title page.</p></div>
+      <div class="module"><h4>Notifications</h4><p>The server sends a push when a new episode or chapter of something you follow comes out.</p></div>
+      <div class="module"><h4>Rewind</h4><p>Your week and your history as story cards: hours watched, most watched, your taste.</p></div>
+      <div class="module"><h4>iPad, Mac, TV</h4><p>Separate iPad layouts, runs on Apple Silicon Macs, and a TV mode: picture on an external display, the iPad as the remote.</p></div>
+      <div class="module"><h4>Server</h4><p>Node.js and PostgreSQL on my own Linux server: accounts, sync, pushes, recommendations and nightly backups.</p></div>
     </div>
 
     <div class="strip" role="group" aria-label="More Sama screens">
       <a class="shot" style="--r:1.917" href="img/sama-movie.webp"><img src="img/sama-movie.webp" width="1725" height="900" loading="lazy" alt="A film page on iPad: poster, rating, watch status, running time and cast."></a>
       <a class="shot" style="--r:0.826" href="img/sama-series.webp"><img src="img/sama-series.webp" width="743" height="900" loading="lazy" alt="A series page on iPad in portrait: seasons, episodes and watch status."></a>
+      <a class="shot" style="--r:0.461" href="img/sama-feed.webp"><img src="img/sama-feed.webp" width="415" height="900" loading="lazy" alt="My Feed on iPhone: stories at the top and a timeline of new and upcoming episodes."></a>
       <a class="shot" style="--r:0.461" href="img/sama-foryou.webp"><img src="img/sama-foryou.webp" width="415" height="900" loading="lazy" alt="The For you page on iPhone: mood picker and suggestions with reasons."></a>
       <a class="shot" style="--r:0.528" href="img/sama-title.webp"><img src="img/sama-title.webp" width="475" height="900" loading="lazy" alt="A title page on iPhone with episode progress."></a>
     </div>
-    <p class="cap">Film page // Series page // Recommendations // Title page. Every page takes its colours from the artwork.</p>
+    <p class="cap">Film page // Series page // My Feed // Recommendations // Title page. Every page takes its colours from the artwork.</p>
   </div>
 
   <article class="feature" id="jeannearte">
