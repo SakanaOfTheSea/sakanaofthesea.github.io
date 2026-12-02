@@ -31,6 +31,7 @@
     <nav class="tabs" aria-label="Sections">
       <a href="#work">Work</a>
       <a href="#experiments">Experiments</a>
+      <a href="#builds">Builds</a>
       <a href="#toolbox">Toolbox</a>
       <a href="#models">3D</a>
       <a href="#contact">Contact</a>
@@ -79,7 +80,7 @@
     </ul>
     <div class="jump">
       <p class="lbl">// In daily use</p>
-      <p class="jump-links"><a href="#sama">Sama</a><a href="#jeannearte">jeannearte.be</a><a href="#budget">Budget</a><a href="#dashboard">Dashboard</a></p>
+      <p class="jump-links"><a href="#sama">Sama</a><a href="#jeannearte">jeannearte.be</a><a href="#patchbay">Patchbay</a><a href="#budget">Budget</a><a href="#dashboard">Dashboard</a></p>
     </div>
     <div class="how">
       <p class="lbl">// How I build</p>
@@ -95,7 +96,7 @@
     <h2 data-decrypt>Work</h2>
     <span class="kana" lang="ja" aria-hidden="true">制作</span>
     <span class="rule"></span>
-    <span class="status">4 in daily use</span>
+    <span class="status">5 in daily use</span>
   </header>
 
   <article class="feature" id="sama">
@@ -114,6 +115,36 @@
     </div>
   </article>
 
+  <div class="dossier" aria-label="Sama in detail">
+    <ul class="stats">
+      <li><b>1,000+</b><span>commits</span></li>
+      <li><b>22</b><span>released versions</span></li>
+      <li><b>45</b><span>automated test scripts</span></li>
+      <li><b>6</b><span>native modules</span></li>
+      <li><b>3</b><span>interface languages</span></li>
+    </ul>
+
+    <div class="modules inside">
+      <div class="module"><h4>Player</h4><p>My own video player: quality switch, MetalFX upscaling, picture clean-up, frame modes, a mini-player that follows you through the app.</p></div>
+      <div class="module"><h4>Offline</h4><p>Background downloads with a home-screen widget, and offline playback through a small streaming server inside the app.</p></div>
+      <div class="module"><h4>Reader</h4><p>A reader for comics and novels that also works offline, and import of your own books: PDF, EPUB, FB2, DOCX.</p></div>
+      <div class="module"><h4>Audiobooks</h4><p>An AI narrator reads a book aloud, and a speech-recognition pass checks the recording before you hear it.</p></div>
+      <div class="module"><h4>Library</h4><p>Films, series, animation and books in one library, with status, progress and score per title, synced both ways with external tracking services.</p></div>
+      <div class="module"><h4>Cloud sync</h4><p>History, progress and time spent move between devices through my own server. Conflicts are shown and resolved, not overwritten.</p></div>
+      <div class="module"><h4>Social</h4><p>Friends, an activity feed and posts, plus push notifications for new episodes, new chapters and friends' activity.</p></div>
+      <div class="module"><h4>Recommendations</h4><p>A "For you" page with a mood picker, and a reason shown next to every suggestion.</p></div>
+      <div class="module"><h4>iPad, Mac, TV</h4><p>Its own iPad layouts, runs on Apple Silicon Macs, and a TV mode: the picture on an external display, the iPad as the remote.</p></div>
+    </div>
+
+    <div class="strip" role="group" aria-label="More Sama screens">
+      <a class="shot" style="--r:1.917" href="img/sama-movie.webp"><img src="img/sama-movie.webp" width="1725" height="900" loading="lazy" alt="A film page on iPad: poster, rating, watch status, running time and cast."></a>
+      <a class="shot" style="--r:0.826" href="img/sama-series.webp"><img src="img/sama-series.webp" width="743" height="900" loading="lazy" alt="A series page on iPad in portrait: seasons, episodes and watch status."></a>
+      <a class="shot" style="--r:0.461" href="img/sama-foryou.webp"><img src="img/sama-foryou.webp" width="415" height="900" loading="lazy" alt="The For you page on iPhone: mood picker and suggestions with reasons."></a>
+      <a class="shot" style="--r:0.528" href="img/sama-title.webp"><img src="img/sama-title.webp" width="475" height="900" loading="lazy" alt="A title page on iPhone with episode progress."></a>
+    </div>
+    <p class="cap">Film page // Series page // Recommendations // Title page. Every page takes its colours from the artwork.</p>
+  </div>
+
   <article class="feature" id="jeannearte">
     <div class="media"><div class="frame">
       <span class="tab">Web // Client site</span>
@@ -125,7 +156,22 @@
       <p class="desc">The website of a massage practice in Belgium: massage menu, online booking, a blog, five languages, light and dark theme. The owner edits texts, prices and opening hours herself in the admin panel.</p>
       <p class="part"><span class="lbl">// My part</span>Planned it with the owner, built it with AI coding tools, and tested the booking flow end to end on a local copy before launch. I deploy and maintain it.</p>
       <ul class="chips"><li>HTML</li><li>Tailwind CSS</li><li>JavaScript</li><li>PHP</li><li>FTP deploy</li></ul>
-      <p class="acts"><a class="btn pri" href="https://jeannearte.be/" rel="noopener">Visit the site ↗</a><!-- QA-SUITE-LINK --></p>
+      <p class="acts"><a class="btn pri" href="https://jeannearte.be/" rel="noopener">Visit the site ↗</a><a class="btn" href="https://github.com/SakanaOfTheSea/jeannearte-qa" rel="noopener">QA test suite ↗</a></p>
+    </div>
+  </article>
+
+  <article class="feature" id="patchbay">
+    <div class="media"><div class="frame">
+      <span class="tab">Windows // Audio</span>
+      <a class="shot" href="img/patchbay.webp"><img src="img/patchbay.webp" width="1600" height="1000" loading="lazy" alt="Patchbay's mixer window: microphone chain, a volume channel per app, output switcher and effects."></a></div>
+      <p class="cap">The mixer: microphone chain, app channels, output switcher</p>
+    </div>
+    <div class="body">
+      <p class="over"><i></i>In daily use</p>
+      <h3>Patchbay</h3>
+      <p class="desc">The audio mixer on my PC. One program in place of Elgato Wave Link and NVIDIA Broadcast: a volume channel per app with separate levels for me and for the call, a microphone chain with VST effects and NVIDIA's noise-removal model, an output switcher that stops Windows from changing my default device, and HomePod output over AirPlay. A Stream Deck plugin puts all of it on keys and dials.</p>
+      <p class="part"><span class="lbl">// My part</span>Wave Link broke NVIDIA Broadcast when it started first, and dropped out whenever Bluetooth headphones connected. I set what the replacement had to do, built it with AI coding tools, tested each build in games and calls, and made it the only audio stack on the PC.</p>
+      <ul class="chips"><li>C++</li><li>WASAPI</li><li>VST3</li><li>NVIDIA Audio Effects</li><li>C# / WPF</li><li>TypeScript</li><li>Stream Deck SDK</li><li>AirPlay 2</li></ul>
     </div>
   </article>
 
@@ -167,9 +213,9 @@
     <h2 data-decrypt>Experiments</h2>
     <span class="kana" lang="ja" aria-hidden="true">実験</span>
     <span class="rule"></span>
-    <span class="status">Not finished</span>
+    <span class="status">4 on file</span>
   </header>
-  <p class="sec-note">Personal projects I learn from. None of them is a product.</p>
+  <p class="sec-note">Personal projects I learn from. None of them is a finished product.</p>
 
   <div class="cards">
     <article class="card cut" id="nodeos">
@@ -181,10 +227,10 @@
     </article>
 
     <article class="card cut" id="capriops">
-      <a class="shot sm" href="img/capriops.webp"><img src="img/capriops-thumb.webp" width="1200" height="675" loading="lazy" alt="CapriOps in demo mode: five session cards with status, current step and counters."></a>
+      <a class="shot sm" href="img/capriops.webp"><img src="img/capriops-thumb.webp" width="1200" height="675" loading="lazy" alt="CapriOps in demo mode on the PC, with two Apple Watch screens: a list of sessions that need an answer, and a relay unreachable error."></a>
       <p class="tag exp">Experiment</p>
       <h3>CapriOps</h3>
-      <p>An always-on-top window that shows every AI coding session on my PC: what each one is doing and which one waits for me. It only reads local files. A companion app puts the same on an Apple Watch and iPhone.</p>
+      <p>An always-on-top window that shows every AI coding session on my PC: what each one is doing and which one waits for me. It only reads local files. A companion app puts the same on my Apple Watch and iPhone, with a clear screen for every failure: PC app offline, token rejected, relay unreachable.</p>
       <ul class="chips"><li>Electron</li><li>Node.js</li><li>Swift (watchOS, iOS)</li></ul>
     </article>
 
@@ -195,13 +241,85 @@
       <p>A world generator for very tall Minecraft worlds, with mountains, rivers and forests calculated on the graphics card, and a <a href="img/minecraft-seedmap.webp">seed map viewer</a>. I set the goals and run the benchmarks and test flights. Not released.</p>
       <ul class="chips"><li>Java (Fabric)</li><li>C++ / CUDA</li><li>Gradle</li></ul>
     </article>
+
+    <article class="card cut" id="towerdefense">
+      <a class="shot sm" href="img/towerdefense.webp"><img src="img/towerdefense.webp" width="1200" height="675" loading="lazy" alt="Campaign map of the tower defense game: districts of a city with the route through its levels."></a>
+      <p class="tag wip">In progress</p>
+      <h3>Tower defense</h3>
+      <p>A 3D tower defense game for iPhone, made with a teammate: procedural maps, a 120-level campaign, and a simulator that plays the levels to check the balance. It already runs on an iPhone. The picture is the campaign map.</p>
+      <ul class="chips"><li>Unity 6</li><li>C#</li><li>Blender</li><li>Python tools</li></ul>
+    </article>
+  </div>
+</section>
+
+<!-- ───────── MORE BUILDS ───────── -->
+<section id="builds" class="sec wrap">
+  <header class="sec-head">
+    <span class="idx">03</span>
+    <h2 data-decrypt>More builds</h2>
+    <span class="kana" lang="ja" aria-hidden="true">記録</span>
+    <span class="rule"></span>
+    <span class="status">8 on file</span>
+  </header>
+  <p class="sec-note">Smaller things I made or run.</p>
+
+  <div class="builds">
+    <article class="build">
+      <p class="kind">Hosting</p>
+      <h3>Game servers for friends</h3>
+      <p>Modded Minecraft servers that I host for friends, since 2019.</p>
+      <ul class="chips"><li>Java</li><li>Mods</li><li>Backups</li></ul>
+    </article>
+    <article class="build">
+      <p class="kind">Monitoring</p>
+      <h3>Reactor control room</h3>
+      <p>A control program for reactors in modded Minecraft: dashboards, automatic shutdown and logs.</p>
+      <ul class="chips"><li>Lua</li><li>ComputerCraft</li></ul>
+      <p class="build-link"><a href="https://github.com/SakanaOfTheSea/MekaCC" rel="noopener">Code on GitHub ↗</a></p>
+    </article>
+    <article class="build">
+      <p class="kind">Thesis project</p>
+      <h3>Warehouse simulator</h3>
+      <p>A warehouse simulation for a friend's master's thesis. The design was my friend's; I helped with the programming.</p>
+      <ul class="chips"><li>Node.js</li><li>Express</li><li>SQLite</li></ul>
+    </article>
+    <article class="build">
+      <p class="kind">Testing</p>
+      <h3>Sama test labs</h3>
+      <p>Test tools for Sama's recommendations, running on local AI models.</p>
+      <ul class="chips"><li>Python</li><li>Ollama</li><li>PyTorch</li></ul>
+    </article>
+    <article class="build">
+      <p class="kind">macOS app</p>
+      <h3>Speaker Split</h3>
+      <p>Plays sound on a Bluetooth speaker and the MacBook speakers together, in sync.</p>
+      <ul class="chips"><li>Swift</li><li>SwiftUI</li><li>Core Audio</li></ul>
+    </article>
+    <article class="build">
+      <p class="kind">Web app</p>
+      <h3>JLPT N5 trainer</h3>
+      <p>Timed practice exams for the Japanese N5 test, graded automatically. Made for my own exam.</p>
+      <ul class="chips"><li>HTML</li><li>JavaScript</li><li>Python</li></ul>
+    </article>
+    <article class="build">
+      <p class="kind">Mobile app</p>
+      <h3>Krop</h3>
+      <p>A calendar app with an AI assistant and a small server of its own on my Raspberry Pi.</p>
+      <ul class="chips"><li>React Native</li><li>Express</li><li>SQLite</li></ul>
+    </article>
+    <article class="build">
+      <p class="kind">Plugin</p>
+      <h3>Spatial voice</h3>
+      <p>A Vencord plugin that places the voices in a Discord call around you, like people in a room.</p>
+      <ul class="chips"><li>TypeScript</li><li>Vencord</li></ul>
+    </article>
   </div>
 </section>
 
 <!-- ───────── TOOLBOX ───────── -->
 <section id="toolbox" class="sec wrap">
   <header class="sec-head">
-    <span class="idx">03</span>
+    <span class="idx">04</span>
     <h2 data-decrypt>Toolbox</h2>
     <span class="kana" lang="ja" aria-hidden="true">技能</span>
     <span class="rule"></span>
@@ -211,7 +329,7 @@
   <div class="modules">
     <div class="module">
       <h3>Support and assets</h3>
-      <p>Internal user support · GLPI (IT asset management, ITSM) · device inventory · Microsoft Office</p>
+      <p>User and customer support · GLPI (IT asset management, ITSM) · device inventory · cPanel · Microsoft Office</p>
     </div>
     <div class="module">
       <h3>Hardware</h3>
@@ -239,13 +357,13 @@
 <!-- ───────── 3D ───────── -->
 <section id="models" class="sec wrap">
   <header class="sec-head">
-    <span class="idx">04</span>
+    <span class="idx">05</span>
     <h2 data-decrypt>3D</h2>
     <span class="kana" lang="ja" aria-hidden="true">造形</span>
     <span class="rule"></span>
-    <span class="status">Study work</span>
+    <span class="status">3 models</span>
   </header>
-  <p class="sec-note">From my year of 3D Animation Production at Howest, 2024–2025. Both made in Blender.</p>
+  <p class="sec-note">The motorcycle and the diorama are from my year of 3D Animation Production at Howest, 2024–2025. The locomotive is a personal model in progress. All made in Blender.</p>
 
   <div class="gallery">
     <figure class="g-main">
@@ -264,13 +382,17 @@
       <a class="shot" href="img/diorama-2.webp"><img src="img/diorama-2.webp" width="1400" height="795" loading="lazy" alt="Close view of the diorama: the cabin porch, a campfire and a small stream."></a>
       <figcaption>Diorama // Detail</figcaption>
     </figure>
+    <figure>
+      <a class="shot" href="img/garratt.webp"><img src="img/garratt.webp" width="1400" height="788" loading="lazy" alt="Clay render of a steam locomotive's driving wheels and rods on the rails, seen from track level."></a>
+      <figcaption>Beyer-Garratt locomotive // In progress</figcaption>
+    </figure>
   </div>
 </section>
 
 <!-- ───────── CONTACT ───────── -->
 <section id="contact" class="sec wrap">
   <header class="sec-head">
-    <span class="idx">05</span>
+    <span class="idx">06</span>
     <h2 data-decrypt>Contact</h2>
     <span class="kana" lang="ja" aria-hidden="true">接続</span>
     <span class="rule"></span>
